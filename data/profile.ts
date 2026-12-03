@@ -4,43 +4,48 @@
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: "Prénom Nom", // À PERSONNALISER
-  initials: "PN", // À PERSONNALISER
-  role: "Développeur Full-Stack", // À PERSONNALISER
-  location: "Ville, Pays", // À PERSONNALISER
+  name: "Ibrahima Sadjo BAH",
+  initials: "IB",
+  role: "Développeur Web & Mobile",
+  location: "Conakry, Guinée",
   availability: "Disponible pour de nouvelles opportunités",
   tagline:
-    "Je conçois et développe des applications web performantes, accessibles et pensées pour leurs utilisateurs.",
+    "Je conçois des applications web et mobiles robustes, du backend au déploiement, et j'automatise les processus grâce au DevOps et aux agents IA.",
   about: [
-    "Passionné par le développement web, je transforme des idées en produits concrets — de la conception de l'interface jusqu'au déploiement en production.",
-    "J'aime travailler sur des projets qui ont un impact réel, écrire du code lisible et maintenable, et apprendre continuellement de nouvelles technologies.",
+    "Diplômé en Génie Logiciel de l'Institut Supérieur d'Informatique (ISI) de Dakar, je suis développeur web et mobile basé à Conakry. J'ai travaillé dans la fintech, les télécoms et le web, chez eCash Guinée, Orange Guinée et Kiwal.",
+    "Je développe des applications complètes avec Laravel, Spring Boot, React et Next.js : gestion scolaire, envoi de SMS, suivi de flotte par GPS, e-commerce… Je mets aussi en place des chaînes CI/CD, la conteneurisation avec Docker et le monitoring.",
+    "Aujourd'hui, je m'intéresse particulièrement à l'IA appliquée : automatiser des tâches métier avec des agents IA pour faire gagner du temps aux équipes.",
   ],
-  email: "ton.email@exemple.com", // À PERSONNALISER
+  email: "bahibrahimsadio@gmail.com",
   siteUrl: "https://ton-portfolio.vercel.app", // À PERSONNALISER (URL après déploiement)
   cvUrl: "", // ex. "/cv.pdf" (place le fichier dans /public) — laisse vide pour masquer le bouton
   socials: [
     { label: "GitHub", href: "https://github.com/ibsadjobah" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/ton-profil" }, // À PERSONNALISER
+    // { label: "LinkedIn", href: "https://www.linkedin.com/in/ton-profil" }, // À PERSONNALISER puis décommenter
   ],
   stats: [
-    { value: "3+", label: "années d'expérience" },
-    { value: "15+", label: "projets réalisés" },
+    { value: "3", label: "entreprises" },
+    { value: "5+", label: "projets réalisés" },
     { value: "10+", label: "technologies maîtrisées" },
   ],
 } as const;
 
 export const skills: { category: string; items: string[] }[] = [
   {
-    category: "Frontend",
-    items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "HTML / CSS"],
+    category: "Frontend & Mobile",
+    items: ["React.js", "Next.js", "Applications mobiles", "Intégration USSD"],
   },
   {
     category: "Backend",
-    items: ["Node.js", "Express", "REST API", "PostgreSQL", "MongoDB"],
+    items: ["Laravel", "Spring Boot", "API REST", "Intégration GPS", "Passerelles SMS"],
   },
   {
-    category: "Outils & DevOps",
-    items: ["Git / GitHub", "Docker", "Vercel", "CI/CD", "Figma"],
+    category: "DevOps",
+    items: ["CI/CD", "GitHub Actions", "GitLab CI", "Docker", "Conteneurisation", "Monitoring"],
+  },
+  {
+    category: "Intelligence artificielle",
+    items: ["Agents IA", "Automatisation de processus"],
   },
 ];
 
@@ -52,29 +57,38 @@ export type Experience = {
   tags: string[];
 };
 
+// Ajoute les dates dans « period » (ex. "2023 — 2024").
 export const experiences: Experience[] = [
   {
-    period: "2024 — Aujourd'hui",
-    title: "Développeur Full-Stack",
-    company: "Entreprise A",
+    period: "Expérience",
+    title: "Développeur Next.js",
+    company: "Kiwal",
     description:
-      "Développement de nouvelles fonctionnalités sur une application SaaS, amélioration des performances et mise en place de tests automatisés.",
-    tags: ["Next.js", "TypeScript", "PostgreSQL"],
+      "Développement d'interfaces web modernes et performantes avec Next.js et React.",
+    tags: ["Next.js", "React.js"],
   },
   {
-    period: "2022 — 2024",
-    title: "Développeur Frontend",
-    company: "Entreprise B",
+    period: "Expérience",
+    title: "Intégrateur USSD",
+    company: "Orange Guinée",
     description:
-      "Création d'interfaces responsives et accessibles, collaboration étroite avec l'équipe design et intégration d'API REST.",
-    tags: ["React", "Tailwind CSS", "REST API"],
+      "Intégration et mise en place de services USSD pour les utilisateurs mobiles.",
+    tags: ["USSD", "Mobile", "Télécoms"],
   },
   {
-    period: "2019 — 2022",
-    title: "Diplôme en Informatique",
-    company: "Université / École",
+    period: "Expérience",
+    title: "Développeur Laravel",
+    company: "eCash Guinée",
     description:
-      "Formation en génie logiciel, algorithmique, bases de données et gestion de projet.",
+      "Développement et maintenance d'applications backend Laravel dans le secteur de la fintech.",
+    tags: ["Laravel", "PHP", "Fintech"],
+  },
+  {
+    period: "2022",
+    title: "Diplôme en Génie Logiciel",
+    company: "Institut Supérieur d'Informatique (ISI), Dakar",
+    description:
+      "Formation en génie logiciel : conception et développement d'applications, bases de données, architecture logicielle et gestion de projet.",
     tags: ["Formation"],
   },
 ];
@@ -87,29 +101,44 @@ export type Project = {
   demo?: string;
 };
 
+// Ajoute les liens « github » et « demo » quand ils sont disponibles.
 export const projects: Project[] = [
+  {
+    title: "Gestion de flotte & GPS",
+    description:
+      "Plateforme de suivi de véhicules avec intégration GPS pour localiser et gérer une flotte en temps réel.",
+    tags: ["Spring Boot", "GPS", "API REST"],
+  },
+  {
+    title: "Application d'envoi de SMS",
+    description:
+      "Service d'envoi de SMS (unitaires et en masse) exposé via une API, pour notifier clients et utilisateurs.",
+    tags: ["Spring Boot", "SMS", "API REST"],
+  },
+  {
+    title: "Application e-commerce",
+    description:
+      "Boutique en ligne avec catalogue de produits, panier et gestion des commandes.",
+    tags: ["Next.js", "React.js"],
+  },
+  {
+    title: "Gestion scolaire",
+    description:
+      "Application de gestion d'établissement : élèves, classes, notes, emplois du temps et suivi administratif.",
+    tags: ["Laravel", "PHP"],
+  },
+  {
+    title: "Gestion de chantier",
+    description:
+      "Outil de pilotage de chantiers : suivi des travaux, des ressources et de l'avancement des projets.",
+    tags: ["Laravel", "PHP"],
+  },
   {
     title: "Portfolio personnel",
     description:
-      "Ce site : un portfolio rapide et responsive construit avec Next.js, TypeScript et Tailwind CSS, déployé sur Vercel.",
+      "Ce site : un portfolio rapide et responsive construit avec Next.js, TypeScript et Tailwind CSS.",
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
     github: "https://github.com/ibsadjobah/my-portfolio",
-  },
-  {
-    title: "Application de gestion de tâches",
-    description:
-      "Application collaborative avec authentification, tableaux Kanban et synchronisation en temps réel.",
-    tags: ["React", "Node.js", "MongoDB"],
-    github: "",
-    demo: "",
-  },
-  {
-    title: "Plateforme e-commerce",
-    description:
-      "Boutique en ligne avec catalogue, panier, paiement sécurisé et tableau de bord d'administration.",
-    tags: ["Next.js", "Stripe", "PostgreSQL"],
-    github: "",
-    demo: "",
   },
 ];
 

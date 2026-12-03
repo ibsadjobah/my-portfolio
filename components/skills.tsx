@@ -4,7 +4,7 @@ import { Section } from "./section";
 export function Skills() {
   return (
     <Section id="competences" eyebrow="02. Compétences" title="Ma boîte à outils">
-      <div className="grid gap-6 md:grid-cols-3">
+      <div className="grid gap-6 md:grid-cols-2">
         {skills.map((group) => (
           <div
             key={group.category}
