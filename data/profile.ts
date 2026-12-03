@@ -8,40 +8,64 @@ export const profile = {
   initials: "IB",
   role: "Développeur Web & Mobile",
   location: "Conakry, Guinée",
+  photo: "/photo.jpg",
   availability: "Disponible pour de nouvelles opportunités",
   tagline:
     "Je conçois des applications web et mobiles robustes, du backend au déploiement, et j'automatise les processus grâce au DevOps et aux agents IA.",
   about: [
-    "Diplômé en Génie Logiciel de l'Institut Supérieur d'Informatique (ISI) de Dakar, je suis développeur web et mobile basé à Conakry. J'ai travaillé dans la fintech, les télécoms et le web, chez eCash Guinée, Orange Guinée et Kiwal.",
-    "Je développe des applications complètes avec Laravel, Spring Boot, React et Next.js : gestion scolaire, envoi de SMS, suivi de flotte par GPS, e-commerce… Je mets aussi en place des chaînes CI/CD, la conteneurisation avec Docker et le monitoring.",
+    "Diplômé en Génie Logiciel de l'Institut Supérieur d'Informatique (ISI) de Dakar, je suis développeur web et mobile basé à Conakry. J'ai travaillé dans la fintech, les télécoms et le web, notamment chez E-cash Guinée, Orange Guinée et aujourd'hui Kiwal.",
+    "Je développe des applications complètes avec Laravel, Spring Boot, React, Next.js et Flutter : gestion scolaire, envoi de SMS, suivi de flotte par GPS, e-commerce… Je sécurise mes API (Spring Security, JWT), je les teste et les documente, puis je les livre avec Docker et des pipelines CI/CD.",
     "Aujourd'hui, je m'intéresse particulièrement à l'IA appliquée : automatiser des tâches métier avec des agents IA pour faire gagner du temps aux équipes.",
+  ],
+  facts: [
+    { label: "Localisation", value: "Conakry, Guinée" },
+    { label: "Formation", value: "Licence pro Génie Logiciel — ISI Dakar" },
+    { label: "Langues", value: "Français, Anglais (intermédiaire)" },
+    { label: "Poste actuel", value: "Développeur backend — Kiwal SARL" },
   ],
   email: "bahibrahimsadio@gmail.com",
   siteUrl: "https://ton-portfolio.vercel.app", // À PERSONNALISER (URL après déploiement)
-  cvUrl: "", // ex. "/cv.pdf" (place le fichier dans /public) — laisse vide pour masquer le bouton
+  cvUrl: "/cv-ibrahima-sadjo-bah.pdf",
   socials: [
     { label: "GitHub", href: "https://github.com/ibsadjobah" },
     // { label: "LinkedIn", href: "https://www.linkedin.com/in/ton-profil" }, // À PERSONNALISER puis décommenter
   ],
   stats: [
-    { value: "3", label: "entreprises" },
-    { value: "5+", label: "projets réalisés" },
-    { value: "10+", label: "technologies maîtrisées" },
+    { value: "3+", label: "années d'expérience" },
+    { value: "5", label: "entreprises" },
+    { value: "10+", label: "projets réalisés" },
   ],
 } as const;
 
 export const skills: { category: string; items: string[] }[] = [
   {
-    category: "Frontend & Mobile",
-    items: ["React.js", "Next.js", "Applications mobiles", "Intégration USSD"],
-  },
-  {
     category: "Backend",
-    items: ["Laravel", "Spring Boot", "API REST", "Intégration GPS", "Passerelles SMS"],
+    items: [
+      "Java / Spring Boot",
+      "PHP / Laravel",
+      "API REST",
+      "Spring Security & JWT",
+      "Spring Data JPA",
+      "Swagger / OpenAPI",
+      "Tests unitaires & intégration (Mockito)",
+    ],
   },
   {
-    category: "DevOps",
-    items: ["CI/CD", "GitHub Actions", "GitLab CI", "Docker", "Conteneurisation", "Monitoring"],
+    category: "Frontend & Mobile",
+    items: ["React.js", "Next.js", "Dart / Flutter", "Kotlin", "Intégration USSD"],
+  },
+  {
+    category: "DevOps & Bases de données",
+    items: [
+      "Git / GitHub",
+      "GitHub Actions",
+      "GitLab CI",
+      "Docker & Docker Compose",
+      "Monitoring & logs",
+      "PostgreSQL",
+      "MySQL",
+      "Firebase",
+    ],
   },
   {
     category: "Intelligence artificielle",
@@ -54,41 +78,74 @@ export type Experience = {
   title: string;
   company: string;
   description: string;
+  points?: string[];
   tags: string[];
 };
 
-// Ajoute les dates dans « period » (ex. "2023 — 2024").
 export const experiences: Experience[] = [
   {
-    period: "Expérience",
-    title: "Développeur Next.js",
-    company: "Kiwal",
+    period: "Mai 2025 — Aujourd'hui",
+    title: "Développeur Web Backend",
+    company: "Kiwal SARL",
     description:
-      "Développement d'interfaces web modernes et performantes avec Next.js et React.",
+      "Développement du site web de l'entreprise avec Next.js.",
     tags: ["Next.js", "React.js"],
   },
   {
-    period: "Expérience",
-    title: "Intégrateur USSD",
+    period: "Oct. 2024 — Déc. 2024",
+    title: "Intégrateur USSD (stage)",
     company: "Orange Guinée",
-    description:
-      "Intégration et mise en place de services USSD pour les utilisateurs mobiles.",
-    tags: ["USSD", "Mobile", "Télécoms"],
+    description: "Développement et intégration de services USSD.",
+    points: [
+      "Développement et intégration de solutions USSD en Kotlin.",
+      "Mise à jour des applications de gestion des services proposés sur USSD.",
+    ],
+    tags: ["Kotlin", "USSD", "Télécoms"],
   },
   {
-    period: "Expérience",
-    title: "Développeur Laravel",
-    company: "eCash Guinée",
-    description:
-      "Développement et maintenance d'applications backend Laravel dans le secteur de la fintech.",
+    period: "Juin 2024 — Sept. 2024",
+    title: "Développeur Web Backend (stage)",
+    company: "E-cash Guinée",
+    description: "Développement backend d'applications métier en Laravel.",
+    points: [
+      "Application de gestion d'établissement : paiements et suivi des élèves et étudiants.",
+      "Backoffice de gestion des agents : suivi des tâches et des missions, en équipe ou en individuel.",
+      "Nouvelle version d'une application de taxi : historique des transactions et des courses entre chauffeurs et clients, gestion des utilisateurs.",
+    ],
     tags: ["Laravel", "PHP", "Fintech"],
   },
   {
-    period: "2022",
-    title: "Diplôme en Génie Logiciel",
+    period: "Avr. 2024",
+    title: "Développeur mobile (formation)",
+    company: "Orange Digital Center",
+    description: "Formation Flutter et développement d'une application de chat.",
+    tags: ["Flutter", "Dart"],
+  },
+  {
+    period: "Août 2023 — Juin 2024",
+    title: "Développeur Web (stage)",
+    company: "Octa Solutions",
+    description: "Conception et développement d'applications web et mobiles.",
+    points: [
+      "Application d'envoi de SMS en Spring Boot.",
+      "Application de gestion des membres du patronat en Laravel.",
+      "Application mobile « Jangen ».",
+    ],
+    tags: ["Spring Boot", "Laravel", "Mobile"],
+  },
+  {
+    period: "2020 — 2022",
+    title: "Licence professionnelle en Génie Logiciel",
     company: "Institut Supérieur d'Informatique (ISI), Dakar",
     description:
-      "Formation en génie logiciel : conception et développement d'applications, bases de données, architecture logicielle et gestion de projet.",
+      "Conception et développement d'applications, bases de données, architecture logicielle et gestion de projet.",
+    tags: ["Formation"],
+  },
+  {
+    period: "2018 — 2019",
+    title: "Génie Informatique",
+    company: "Université Dakar Bourguiba (UDB)",
+    description: "Fondamentaux de l'informatique et de la programmation.",
     tags: ["Formation"],
   },
 ];
@@ -112,8 +169,8 @@ export const projects: Project[] = [
   {
     title: "Application d'envoi de SMS",
     description:
-      "Service d'envoi de SMS (unitaires et en masse) exposé via une API, pour notifier clients et utilisateurs.",
-    tags: ["Spring Boot", "SMS", "API REST"],
+      "Service d'envoi de SMS (unitaires et en masse) exposé via une API sécurisée, pour notifier clients et utilisateurs.",
+    tags: ["Spring Boot", "Spring Security", "API REST"],
   },
   {
     title: "Application e-commerce",
@@ -124,8 +181,8 @@ export const projects: Project[] = [
   {
     title: "Gestion scolaire",
     description:
-      "Application de gestion d'établissement : élèves, classes, notes, emplois du temps et suivi administratif.",
-    tags: ["Laravel", "PHP"],
+      "Gestion d'établissement : inscriptions, paiements des frais et suivi des élèves et étudiants.",
+    tags: ["Laravel", "PHP", "MySQL"],
   },
   {
     title: "Gestion de chantier",
@@ -134,11 +191,10 @@ export const projects: Project[] = [
     tags: ["Laravel", "PHP"],
   },
   {
-    title: "Portfolio personnel",
+    title: "Application de chat",
     description:
-      "Ce site : un portfolio rapide et responsive construit avec Next.js, TypeScript et Tailwind CSS.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-    github: "https://github.com/ibsadjobah/my-portfolio",
+      "Application mobile de messagerie développée pendant la formation Flutter de l'Orange Digital Center.",
+    tags: ["Flutter", "Dart"],
   },
 ];
 

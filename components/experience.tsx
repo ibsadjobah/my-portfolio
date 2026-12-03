@@ -16,6 +16,13 @@ export function ExperienceSection() {
             <p className="mt-3 max-w-3xl leading-7 text-muted">
               {exp.description}
             </p>
+            {exp.points && (
+              <ul className="mt-3 max-w-3xl list-disc space-y-1 pl-5 leading-7 text-muted marker:text-accent">
+                {exp.points.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+            )}
             <div className="mt-4 flex flex-wrap gap-2">
               {exp.tags.map((tag) => (
                 <Tag key={tag}>{tag}</Tag>
