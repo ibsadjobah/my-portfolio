@@ -6,8 +6,10 @@
   --foreground: #18181b;
   --muted: #52525b;
   --border: #e4e4e7;
-  --accent: #4f46e5;
-  --accent-soft: #eef2ff;
+  /* Cyan « info » de Bootstrap, assombri pour rester lisible sur fond clair */
+  --accent: #0e7490;
+  --accent-foreground: #ffffff;
+  --accent-soft: #e0f7fc;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,8 +19,10 @@
     --foreground: #fafafa;
     --muted: #a1a1aa;
     --border: #27272a;
-    --accent: #818cf8;
-    --accent-soft: #1e1b4b;
+    /* Cyan « info » de Bootstrap (#0dcaf0), lumineux sur fond sombre */
+    --accent: #0dcaf0;
+    --accent-foreground: #04222a;
+    --accent-soft: #08343f;
   }
 }
 
@@ -29,6 +33,7 @@
   --color-muted: var(--muted);
   --color-border: var(--border);
   --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
   --color-accent-soft: var(--accent-soft);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
@@ -46,5 +51,5 @@ body {
 
 ::selection {
   background: var(--accent);
-  color: white;
+  color: var(--accent-foreground);
 }

@@ -9,11 +9,11 @@ export const profile = {
   role: "Développeur Web & Mobile",
   location: "Conakry, Guinée",
   photo: "/photo.jpg",
-  availability: "Disponible pour de nouvelles opportunités",
+  availability: "Disponible pour des missions freelance",
   tagline:
     "Je conçois des applications web et mobiles robustes, du backend au déploiement, et j'automatise les processus grâce au DevOps et aux agents IA.",
   about: [
-    "Diplômé en Génie Logiciel de l'Institut Supérieur d'Informatique (ISI) de Dakar, je suis développeur web et mobile basé à Conakry. J'ai travaillé dans la fintech, les télécoms et le web, notamment chez E-cash Guinée, Orange Guinée et aujourd'hui Kiwal.",
+    "Diplômé en Génie Logiciel de l'Institut Supérieur d'Informatique (ISI) de Dakar, je suis développeur web et mobile basé à Conakry. J'ai travaillé dans la fintech, les télécoms et le web, notamment chez E-cash Guinée, Orange Guinée et Kiwal. Je travaille aujourd'hui en freelance et j'accompagne mes clients de la conception jusqu'à la mise en production.",
     "Je développe des applications complètes avec Laravel, Spring Boot, React, Next.js et Flutter : gestion scolaire, envoi de SMS, suivi de flotte par GPS, e-commerce… Je sécurise mes API (Spring Security, JWT), je les teste et les documente, puis je les livre avec Docker et des pipelines CI/CD.",
     "Aujourd'hui, je m'intéresse particulièrement à l'IA appliquée : automatiser des tâches métier avec des agents IA pour faire gagner du temps aux équipes.",
   ],
@@ -21,7 +21,7 @@ export const profile = {
     { label: "Localisation", value: "Conakry, Guinée" },
     { label: "Formation", value: "Licence pro Génie Logiciel — ISI Dakar" },
     { label: "Langues", value: "Français, Anglais (intermédiaire)" },
-    { label: "Poste actuel", value: "Développeur backend — Kiwal SARL" },
+    { label: "Statut", value: "Développeur freelance" },
   ],
   email: "bahibrahimsadio@gmail.com",
   siteUrl: "https://ton-portfolio.vercel.app", // À PERSONNALISER (URL après déploiement)
@@ -84,7 +84,20 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    period: "Mai 2025 — Aujourd'hui",
+    period: "Actuellement",
+    title: "Développeur Web & Mobile freelance",
+    company: "Indépendant",
+    description:
+      "Conception, développement et déploiement d'applications web et mobiles sur mesure pour des clients.",
+    points: [
+      "Applications web avec Laravel, Spring Boot, React et Next.js.",
+      "Mise en production avec Docker et des pipelines CI/CD.",
+      "Automatisation de processus métier avec des agents IA.",
+    ],
+    tags: ["Freelance", "Full-Stack", "DevOps", "IA"],
+  },
+  {
+    period: "Mai 2025 — 2026", // À AJUSTER : mois de fin chez Kiwal
     title: "Développeur Web Backend",
     company: "Kiwal SARL",
     description:
