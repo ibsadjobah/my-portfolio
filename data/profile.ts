@@ -14,9 +14,32 @@ export const profile = {
     "Je conçois des applications web et mobiles robustes, du backend au déploiement, et j'automatise les processus grâce au DevOps et aux agents IA.",
   about: [
     "Diplômé en Génie Logiciel de l'Institut Supérieur d'Informatique (ISI) de Dakar, je suis développeur web et mobile basé à Conakry. J'ai travaillé dans la fintech, les télécoms et le web, notamment chez E-cash Guinée, Orange Guinée et Kiwal. Je travaille aujourd'hui en freelance et j'accompagne mes clients de la conception jusqu'à la mise en production.",
-    "Je développe des applications complètes avec Laravel, Spring Boot, React, Next.js et Flutter : gestion scolaire, envoi de SMS, suivi de flotte par GPS, e-commerce… Je sécurise mes API (Spring Security, JWT), je les teste et les documente, puis je les livre avec Docker et des pipelines CI/CD.",
     "Aujourd'hui, je m'intéresse particulièrement à l'IA appliquée : automatiser des tâches métier avec des agents IA pour faire gagner du temps aux équipes.",
   ],
+  workflow: {
+    intro:
+      "Ma façon de mener un projet, étape par étape :",
+    steps: [
+      {
+        title: "Concevoir & développer",
+        text: "Des applications web et mobiles complètes avec Laravel, Spring Boot, React, Next.js et Flutter.",
+      },
+      {
+        title: "Sécuriser",
+        text: "Des API protégées par l'authentification et l'autorisation (Spring Security, JWT).",
+      },
+      {
+        title: "Tester & documenter",
+        text: "Tests unitaires et d'intégration, documentation des API avec Swagger / OpenAPI.",
+      },
+      {
+        title: "Livrer",
+        text: "Conteneurisation avec Docker et déploiement automatisé via des pipelines CI/CD.",
+      },
+    ],
+    examples:
+      "Exemples de réalisations : gestion scolaire, envoi de SMS, suivi de flotte par GPS, e-commerce.",
+  },
   facts: [
     { label: "Localisation", value: "Conakry, Guinée" },
     { label: "Formation", value: "Licence pro Génie Logiciel — ISI Dakar" },
