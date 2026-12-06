@@ -1,7 +1,15 @@
 import Image from "next/image";
 import { profile, skills } from "@/data/profile";
 
-const stack = skills.flatMap((group) => group.items).filter((item) => item.length < 26);
+const mainStack = ["Spring Boot", "Laravel", "React.js", "Next.js"];
+
+// Bandeau défilant : la stack principale d'abord, puis le reste des compétences.
+const stack = [
+  ...mainStack,
+  ...skills
+    .flatMap((group) => group.items)
+    .filter((item) => item.length < 26 && !mainStack.some((m) => item.includes(m))),
+];
 
 export function Hero() {
   return (
@@ -81,7 +89,7 @@ export function Hero() {
           </div>
           <div className="absolute -bottom-5 -left-4 rounded-2xl border border-border bg-surface/90 px-4 py-3 shadow-xl backdrop-blur sm:-left-8">
             <p className="font-mono text-[11px] uppercase tracking-widest text-accent">Stack</p>
-            <p className="mt-0.5 text-sm font-semibold">Laravel · Spring Boot · Next.js</p>
+            <p className="mt-0.5 text-sm font-semibold">{mainStack.join(" · ")}</p>
           </div>
         </div>
       </div>
