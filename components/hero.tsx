@@ -6,13 +6,12 @@ const stack = skills.flatMap((group) => group.items).filter((item) => item.lengt
 export function Hero() {
   return (
     <section className="relative -mt-[72px] overflow-hidden pt-[72px]">
-      <div aria-hidden className="bg-grid pointer-events-none absolute inset-0" />
       <div
         aria-hidden
         className="pointer-events-none absolute -top-32 right-0 h-[520px] w-[520px] rounded-full bg-accent/20 blur-[120px]"
       />
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-6 pb-20 pt-16 sm:pt-24 lg:grid-cols-[1.15fr_0.85fr]">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-6 pb-20 pt-8 sm:pt-12 lg:grid-cols-[1.15fr_0.85fr]">
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/80 px-3 py-1.5 text-xs font-medium text-muted backdrop-blur">
             <span className="relative flex h-2 w-2">
