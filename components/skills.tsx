@@ -3,19 +3,28 @@ import { Section } from "./section";
 
 export function Skills() {
   return (
-    <Section id="competences" eyebrow="02. Compétences" title="Ma boîte à outils">
-      <div className="grid gap-6 md:grid-cols-2">
-        {skills.map((group) => (
+    <Section
+      id="competences"
+      eyebrow="Compétences"
+      title="Une stack complète, du backend au déploiement"
+    >
+      <div className="grid gap-5 md:grid-cols-2">
+        {skills.map((group, i) => (
           <div
             key={group.category}
-            className="rounded-2xl border border-border bg-surface p-6"
+            className="reveal rounded-3xl border border-border bg-surface p-7"
           >
-            <h3 className="font-semibold">{group.category}</h3>
-            <ul className="mt-4 flex flex-wrap gap-2">
+            <div className="flex items-baseline justify-between">
+              <h3 className="text-lg font-semibold">{group.category}</h3>
+              <span className="font-mono text-xs text-muted">
+                0{i + 1} / 0{skills.length}
+              </span>
+            </div>
+            <ul className="mt-5 flex flex-wrap gap-2">
               {group.items.map((item) => (
                 <li
                   key={item}
-                  className="rounded-md border border-border px-3 py-1.5 text-sm text-muted"
+                  className="rounded-full border border-border bg-background px-3.5 py-1.5 text-sm text-muted transition hover:border-accent hover:text-accent"
                 >
                   {item}
                 </li>

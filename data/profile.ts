@@ -36,16 +36,12 @@ export const profile = {
         title: "Livrer",
         text: "Conteneurisation avec Docker et déploiement automatisé via des pipelines CI/CD.",
       },
+      {
+        title: "Maintenir",
+        text: "Suivi en production, monitoring, corrections et évolutions de l'application.",
+      },
     ],
-    examples:
-      "Exemples de réalisations : gestion scolaire, envoi de SMS, suivi de flotte par GPS, e-commerce.",
   },
-  facts: [
-    { label: "Localisation", value: "Conakry, Guinée" },
-    { label: "Formation", value: "Licence pro Génie Logiciel — ISI Dakar" },
-    { label: "Langues", value: "Français, Anglais (intermédiaire)" },
-    { label: "Statut", value: "Développeur freelance" },
-  ],
   email: "bahibrahimsadio@gmail.com",
   siteUrl: "https://ton-portfolio.vercel.app", // À PERSONNALISER (URL après déploiement)
   cvUrl: "/cv-ibrahima-sadjo-bah.pdf",
@@ -188,7 +184,10 @@ export const experiences: Experience[] = [
 
 export type Project = {
   title: string;
+  category: string;
+  icon: "gps" | "sms" | "cart" | "school" | "site" | "chat";
   description: string;
+  highlights: string[];
   tags: string[];
   github?: string;
   demo?: string;
@@ -198,46 +197,75 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: "Gestion de flotte & GPS",
+    category: "Logistique",
+    icon: "gps",
     description:
       "Plateforme de suivi de véhicules avec intégration GPS pour localiser et gérer une flotte en temps réel.",
+    highlights: [
+      "Localisation des véhicules en temps réel",
+      "Gestion et suivi de la flotte",
+      "Intégration GPS via une API REST",
+    ],
     tags: ["Spring Boot", "GPS", "API REST"],
   },
   {
     title: "Application d'envoi de SMS",
+    category: "Communication",
+    icon: "sms",
     description:
-      "Service d'envoi de SMS (unitaires et en masse) exposé via une API sécurisée, pour notifier clients et utilisateurs.",
-    tags: ["Spring Boot", "Spring Security", "API REST"],
+      "Service d'envoi de SMS exposé via une API sécurisée, pour notifier clients et utilisateurs.",
+    highlights: ["Envoi unitaire et en masse", "API sécurisée (Spring Security)"],
+    tags: ["Spring Boot", "Spring Security"],
   },
   {
     title: "Application e-commerce",
-    description:
-      "Boutique en ligne avec catalogue de produits, panier et gestion des commandes.",
+    category: "Commerce en ligne",
+    icon: "cart",
+    description: "Boutique en ligne moderne, rapide et responsive.",
+    highlights: ["Catalogue de produits", "Panier et gestion des commandes"],
     tags: ["Next.js", "React.js"],
   },
   {
     title: "Gestion scolaire",
+    category: "Éducation",
+    icon: "school",
     description:
-      "Gestion d'établissement : inscriptions, paiements des frais et suivi des élèves et étudiants.",
+      "Application de gestion d'établissement qui centralise la vie administrative et financière de l'école.",
+    highlights: [
+      "Inscriptions des élèves et étudiants",
+      "Paiement et suivi des frais de scolarité",
+      "Suivi des élèves et étudiants",
+    ],
     tags: ["Laravel", "PHP", "MySQL"],
   },
   {
     title: "Gestion de chantier",
+    category: "BTP",
+    icon: "site",
     description:
-      "Outil de pilotage de chantiers : suivi des travaux, des ressources et de l'avancement des projets.",
+      "Outil de pilotage pour suivre les chantiers, de leur lancement à leur livraison.",
+    highlights: [
+      "Suivi des travaux",
+      "Gestion des ressources",
+      "Avancement des projets",
+    ],
     tags: ["Laravel", "PHP"],
   },
   {
     title: "Application de chat",
+    category: "Mobile",
+    icon: "chat",
     description:
       "Application mobile de messagerie développée pendant la formation Flutter de l'Orange Digital Center.",
+    highlights: ["Messagerie mobile", "Interface Flutter"],
     tags: ["Flutter", "Dart"],
   },
 ];
 
 export const navLinks = [
+  { href: "#projets", label: "Projets" },
   { href: "#a-propos", label: "À propos" },
   { href: "#competences", label: "Compétences" },
   { href: "#parcours", label: "Parcours" },
-  { href: "#projets", label: "Projets" },
   { href: "#contact", label: "Contact" },
 ];
