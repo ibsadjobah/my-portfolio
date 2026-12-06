@@ -185,7 +185,7 @@ export const experiences: Experience[] = [
 export type Project = {
   title: string;
   category: string;
-  icon: "gps" | "sms" | "cart" | "school" | "site" | "chat";
+  icon: "gps" | "sms" | "rental" | "school" | "site" | "chat";
   description: string;
   highlights: string[];
   tags: string[];
@@ -218,12 +218,17 @@ export const projects: Project[] = [
     tags: ["Spring Boot", "Spring Security"],
   },
   {
-    title: "Application e-commerce",
-    category: "Commerce en ligne",
-    icon: "cart",
-    description: "Boutique en ligne moderne, rapide et responsive.",
-    highlights: ["Catalogue de produits", "Panier et gestion des commandes"],
-    tags: ["Next.js", "React.js"],
+    title: "Gestion locative",
+    category: "Immobilier",
+    icon: "rental",
+    description:
+      "Application pour les agences immobilières qui gèrent plusieurs bâtiments et mettent en location des logements meublés ou non meublés.",
+    highlights: [
+      "Gestion de plusieurs bâtiments",
+      "Logements meublés et non meublés",
+      "Suivi des locations",
+    ],
+    tags: ["Immobilier", "Location"], // À PERSONNALISER : technologies utilisées
   },
   {
     title: "Gestion scolaire",

@@ -14,11 +14,11 @@ const icons: Record<Project["icon"], React.ReactNode> = {
       <path d="M22 2 11 13" />
     </>
   ),
-  cart: (
+  rental: (
     <>
-      <circle cx="8" cy="21" r="1" />
-      <circle cx="19" cy="21" r="1" />
-      <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+      <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" />
+      <path d="M6 12H4a2 2 0 0 0-2 2v8h4M18 9h2a2 2 0 0 1 2 2v11h-4" />
+      <path d="M10 6h4M10 10h4M10 14h4M10 18h4" />
     </>
   ),
   school: (
@@ -51,7 +51,7 @@ export function Projects() {
       id="projets"
       eyebrow="Projets"
       title="Des réalisations concrètes, au service de vrais besoins"
-      intro="Logistique, éducation, BTP, commerce, communication : une sélection d'applications que j'ai conçues et développées de bout en bout."
+      intro="Logistique, immobilier, éducation, BTP, communication : une sélection d'applications que j'ai conçues et développées de bout en bout."
     >
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((project, i) => (
