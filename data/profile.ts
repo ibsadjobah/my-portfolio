@@ -228,7 +228,7 @@ export const projects: Project[] = [
       "Logements meublés et non meublés",
       "Suivi des locations",
     ],
-    tags: ["Immobilier", "Location"], // À PERSONNALISER : technologies utilisées
+    tags: ["Laravel", "PHP"],
   },
   {
     title: "Gestion scolaire",
